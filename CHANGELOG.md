@@ -9,6 +9,10 @@ Features list **Access:** — how to actually reach the content in-game.
 
 ## [0.510]
 
+### Fixes
+
+- **Highcliffe Castle siege: defenders no longer get stuck inside the gatehouse.** Some defending archers were pushed off the gatehouse top into its sealed inner passage, where nobody could reach or kill them, and your attackers crowded the gate trying to get at them instead of taking the walls. Their wall post now sits further along the wall walk. (A bug from Prophesy of Pendor itself.) **Access:** besiege Highcliffe Castle and lead the wall assault.
+
 ---
 
 ## [0.500]
