@@ -19,6 +19,7 @@ Saves from 0.500 and 0.510 keep working.
 
 - **The README's title and install steps now name the right version.** The 0.510 README still said 0.500.
 - **The companion report now shows Noldor training and the days left.** A companion you sent to the Noldor was listed as "Attempting to rejoin party, (Whereabouts unknown.)". Their character note now shows the right status too. Once the training is over it says they are expected back imminently, and the training reward now arrives the moment you welcome them back. Works in existing saves. (Reported by Sharken.) **Access:** Reports → View companion mission report.
+- **Knighthood Order training: the steward now tells you who gets trained.** Training an order has improved its sergeants as well as its knights since the order upgrade overhaul (Tweak 2u), but he never said so. He now names the knights and says their sergeants train with them to a lesser degree. Minor orders, which have no sergeants, no longer raise the stats of a tavern ransom broker when you train their knights. Costs and gains are unchanged. Works in existing saves. **Access:** in your own town or castle with an order chapter, talk to the steward → "I wish to go to the War room." → "I want to improve the quality of the …".
 
 ---
 
