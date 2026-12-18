@@ -1,10 +1,10 @@
-# Immersive Pendor (Beta)
+# Immersive Pendor
 
 ## Description
 
 Immersive Pendor is a solo-built overhaul submod for **Prophesy of Pendor** that deepens the roleplay and quality of life of the base mod. It adds new companion storylines, world-map events, and diplomacy options, and smooths out dozens of everyday rough edges, all while staying true to Pendor's tone and lore.
 
-This is a **beta**: I'm a one-man army bug reports or feedback are hugely appreciated.
+Immersive Pendor is **out of beta** as of version 1.0. I'm a one-man army, so bug reports and feedback are hugely appreciated.
 
 See the full version history in the [changelog](CHANGELOG.md).
 
@@ -66,7 +66,7 @@ Morgh's Editor v1.50 can open and save Immersive Pendor's troops (fixed in 0.500
 
 This is a living project. The rough priorities going forward:
 
-- **Stability first** — squash bugs and polish what's already in the beta. Reported issues take priority over new content.
+- **Stability first** — squash bugs and polish what's already in the mod. Reported issues take priority over new content.
 - **A personal quest for every companion** — extend the multi-stage backstory arcs until *all* of Pendor's companions have one, not just the current handful.
 - **A main questline (longer term)** — an overarching story to give the campaign a narrative spine, once the companion arcs are in place.
 

@@ -7,9 +7,9 @@ Features list **Access:** — how to actually reach the content in-game.
 
 ---
 
-## [0.520]
+## [1.0]
 
-Saves from 0.500 and 0.510 keep working.
+**Immersive Pendor is out of beta.** Saves from 0.500 and 0.510 keep working.
 
 ### Changes
 
