@@ -13,7 +13,7 @@ Saves from 0.500 and 0.510 keep working.
 
 ### Changes
 
-- **Sadren, the leader of the Noldor, now wears the Viridian Emerald Rune Plate with Cape.** Before, he wore the same armour as Aeldarian and Ithilrandir. The Noldor tournament champion reward is unchanged. In an existing save he changes the next time you enter the hall. (Idea from Falkrun's Pendor ReVision.) **Access:** go to Elacrai and choose "Go to the Noldor castle hall."
+- **Sadren, the leader of the Noldor, now wears the Viridian Emerald Rune Plate with Cape.** Before, he wore the same armour as Aeldarian and Ithilrandir. The Noldor tournament champion reward is unchanged. In an existing save he changes the next time you enter the hall. (Idea from Falkrun's Pendor ReVision.) **Access:** go to Elacrai and choose "Go to the Noldor castle hall." Elacrai appears on the map once you have finished the quest "Befriending the Noldor" and have 30 relation with the Noldor.
 
 ### Fixes
 
