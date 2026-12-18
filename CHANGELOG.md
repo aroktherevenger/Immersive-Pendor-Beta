@@ -21,6 +21,8 @@ Saves from 0.500 and 0.510 keep working.
 
 - **A claimant to a throne can now ride with you as a companion.** You no longer have to start a rebellion to travel with one. All five can join: Sir Darlion, Madame Ursula, Emir Xerxes, Jarl Inar Ironhand and Demosthenes Augustus. You can manage their gear like any companion's, they draw no wage, and they keep their claim: part ways at any time, and you can still back them for the throne later. With Sir Darlion beside you, you can found the Order of the Griffon without a Qualis Gem, and with Madame Ursula the Order of the Falcon; the usual gold, honor and town are still needed. You need Persuasion 7, 350 renown and a free place in your party, and they refuse if you already back another claimant or serve the ruler they claim against. Works in existing saves. **Access:** find a claimant in a town's castle hall (travelers in the taverns sell their location for 300 denars) → hear their story → "Ride with me until your day comes." To part ways: Party screen → Talk.
 
+- **New cheat: force peace with a kingdom.** If a war is going badly, pick a kingdom at war with you or your realm and the war ends at once. If you have a kingdom, you get a normal peace: prisoners go free, sieges between the two sides are lifted and a 20-day truce starts. If you have no kingdom, that kingdom simply stops being hostile to you, and any siege you were leading against it ends. A king you are helping a claimant to overthrow is not listed. Works in existing saves. (Community suggestion.) **Access:** turn on cheats in Warband's options, then camp → "Cheat Menu." → "Force peace with a kingdom ...".
+
 ### Fixes
 
 - **The README's title and install steps now name the right version.** The 0.510 README still said 0.500.
