@@ -18,7 +18,7 @@ Saves from 0.500 and 0.510 keep working.
 ### Fixes
 
 - **The README's title and install steps now name the right version.** The 0.510 README still said 0.500.
-- **The companion report now shows Noldor training and the days left.** A companion you sent to the Noldor was listed as "Attempting to rejoin party, (Whereabouts unknown.)". Their character note now shows the right status too. Works in existing saves. (Reported by Sharken.) **Access:** Reports → View companion mission report.
+- **The companion report now shows Noldor training and the days left.** A companion you sent to the Noldor was listed as "Attempting to rejoin party, (Whereabouts unknown.)". Their character note now shows the right status too. Once the training is over it says they are expected back imminently, and the training reward now arrives the moment you welcome them back. Works in existing saves. (Reported by Sharken.) **Access:** Reports → View companion mission report.
 
 ---
 
