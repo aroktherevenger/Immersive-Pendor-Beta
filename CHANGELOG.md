@@ -15,6 +15,8 @@ Saves from 0.500 and 0.510 keep working.
 
 - **Sadren, the leader of the Noldor, now wears the Viridian Emerald Rune Plate with Cape.** Before, he wore the same armour as Aeldarian and Ithilrandir. The Noldor tournament champion reward is unchanged. In an existing save he changes the next time you enter the hall. (Idea from Falkrun's Pendor ReVision.) **Access:** go to Elacrai and choose "Go to the Noldor castle hall." Elacrai appears on the map once you have finished the quest "Befriending the Noldor" and have 30 relation with the Noldor.
 
+- **Captured enemy leaders can buy their freedom with their signature gear, and come back to fight you again.** (Tweaks 1d and 1e, reworked.) You can now take Maltise's Asp Throwing Axes and Wolfbode the Slayer's axe. Taking Aeldarian's or Ithilrandir's weapon or rune plate, or Maltise's armour set, no longer removes them from the game: they return in ordinary gear, though it can take many weeks, even months, of game time. Each leader gives up each of these only once. If you want a leader gone for good, choose "Keep your gear and return to your homeland." Careful: for Maltise, a similar line used to be the one that gave you her armour set. Works in existing saves, but leaders you already sent home, killed or took this gear from stay gone. **Access:** defeat the leader's army and take them prisoner, then Party screen → select them → Talk.
+
 ### Fixes
 
 - **The README's title and install steps now name the right version.** The 0.510 README still said 0.500.
