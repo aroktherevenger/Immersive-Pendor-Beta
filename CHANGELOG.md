@@ -23,6 +23,8 @@ Saves from 0.500 and 0.510 keep working.
 
 - **New cheat: force peace with a kingdom.** If a war is going badly, pick a kingdom at war with you or your realm and the war ends at once. If you have a kingdom, you get a normal peace: prisoners go free, sieges between the two sides are lifted and a 20-day truce starts. If you have no kingdom, that kingdom simply stops being hostile to you, and any siege you were leading against it ends. A king you are helping a claimant to overthrow is not listed. Works in existing saves. (Community suggestion.) **Access:** turn on cheats in Warband's options, then camp → "Cheat Menu." → "Force peace with a kingdom ...".
 
+- **Your steward can sell the prisoners in your cells.** In a castle or town you own, the seneschal now offers to sell its common prisoners at the ransom broker's price. If a broker is in that town he buys them at once. Otherwise a Prisoner Train with 10 men from the garrison (10 or 20 more if you ask; 10 always stay behind) takes them to the nearest town with a broker in your realm or a trade partner at peace with you. The steward tells you the town and the gold first, and you are paid when the train arrives. If it is beaten on the road, the gold is lost and the prisoners go free, and its guards are gone either way. If trade breaks off or war starts, it comes home and the prisoners go back to the cells. Captured lords are not sold. Works in existing saves. **Access:** own a castle or town with common prisoners in it → talk to its seneschal → "I want you to sell the prisoners in our cells."
+
 ### Fixes
 
 - **The README's title and install steps now name the right version.** The 0.510 README still said 0.500.
