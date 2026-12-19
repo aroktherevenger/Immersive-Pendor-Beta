@@ -11,7 +11,7 @@ Six companions have a personal questline: **Ansen**, **Sir Rayne**, **Leslie**, 
 - **"Something on their mind" notice.** When a quest can be started, a message appears once: *"(Name) seems to have something weighing on their mind. You may wish to speak with them."* It only appears while the companion is in your party, and only once per companion.
 - **Reward messages.** When a companion gains skills from their quest, a message names each one, for example *"Alyssa: Power Strike +1."*
 - **Honor and relation numbers.** Immersive Pendor multiplies every honor and relation gain by 1.5 (rounded down). The numbers below are what you actually receive and see on screen.
-- **Quest bands** you must defeat are set to hold their position and are not attacked by other parties, so only you can destroy them. Some have their own name (Snowcat Raiders, Factor's Slavers, Ledger Slavers, Mystmountain Raiders of the Old Marks) and always show on the map; the others look like ordinary bands of the same type.
+- **Quest bands** you must defeat are set to hold their position and are not attacked by other parties, so only you can destroy them. Some have their own name (Snowcat Raiders, Factor's Slavers, Ledger Slavers, Mystmountain Raiders of the Old Marks, Death Cult Hunters, Old Snake Cult Shrine) and always show on the map; the others look like ordinary bands of the same type.
 - **Timing.** Some steps are checked once per in-game day, so a quest band can take up to a day to appear, and the next step can take up to a day to unlock after you win.
 - **Old saves.** These quests rely on background checks that were added in specific versions. A save started on a version without them may not unlock a quest (not confirmed for every version). A new campaign is the safe choice.
 
@@ -244,11 +244,14 @@ Alyssa was raised as a priestess of the Snake Cult in a temple near Cez. The cul
 | "Not today. Stay near the column, and we will talk when there is less on the fire." | The offer comes back after another **30 days**. |
 
 ### Stage 1: the hunters near Janos
-- Within a day, an **Azi Dahaka Death Cult Marauders** band appears near **Janos**. Destroy it. The next step unlocks up to a day later.
+- Within a day, a band called the **Death Cult Hunters** camps near **Janos**: 23 men, led by an Anaconda Knight. It always shows on the map. Destroy it. The next step unlocks up to a day later.
 
 ### Stage 2: the shrine near Cez
 - Talk to Alyssa: **"The hunters are dead, Alyssa. You can breathe now."** Answer "We will ride. Bring the spear anyway."
-- Within a day, a **Snake Cult Shrine** appears near **Cez**. It is a hideout and may only become visible when you get close. Attack and clear it (how the fight plays out is not confirmed). The next step unlocks up to a day later.
+- Within a day, the **Old Snake Cult Shrine** appears near **Cez**. It always shows on the map.
+- **Bring Alyssa.** You can only attack while she is in your party.
+- It is a hideout fight, on foot: only you and the first six in your party list go in, so keep your best people (and Alyssa) at the top. A **Serpent Priestess** and an **Anaconda Knight** hold it along with the usual cultists, more of them the higher your level.
+- If you lose, the shrine stays and you can attack again. When you win, the next step unlocks at once.
 
 ### Stage 3: the resolution
 Talk to Alyssa: **"The shrine is silent now, Alyssa."** Answer "Keep the armour. Let us go and find your market."
