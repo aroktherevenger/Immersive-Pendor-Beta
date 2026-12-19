@@ -27,6 +27,8 @@ Features list **Access:** — how to actually reach the content in-game.
 
 - **Red Fletcher Longbowmen now defend the Brotherhood Cache.** The outlawed Red Fletcher order stands with the Red Brotherhood: about 1 in 10 of a cache's defenders is now a Red Fletcher Longbowman, a level-35 archer in place of a Red Brotherhood guildsman of the same level. Other lairs are unchanged. Works in existing saves. **Access:** buy a cache map from a tavern traveller, then attack the Brotherhood Cache.
 
+- **Five hidden town chests.** The tavern traveller's treasure map can now lead to a hidden chest in Sarleon, Cez or Ishkoman, as well as Rane and Valonbray: one per original realm. The new chests stand near each city's tavern. **Access:** any tavern → talk to the traveller → ask for rumors → buy the map (200 denars) → go to the named city → "Take a walk around the streets." → the chest by the tavern door.
+
 ### Fixes
 
 - **The README's title and install steps now name the right version.** The 0.510 README still said 0.500.
