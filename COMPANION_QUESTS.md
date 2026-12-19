@@ -11,7 +11,7 @@ Six companions have a personal questline: **Ansen**, **Sir Rayne**, **Leslie**, 
 - **"Something on their mind" notice.** When a quest can be started, a message appears once: *"(Name) seems to have something weighing on their mind. You may wish to speak with them."* It only appears while the companion is in your party, and only once per companion.
 - **Reward messages.** When a companion gains skills from their quest, a message names each one, for example *"Alyssa: Power Strike +1."*
 - **Honor and relation numbers.** Immersive Pendor multiplies every honor and relation gain by 1.5 (rounded down). The numbers below are what you actually receive and see on screen.
-- **Quest bands** you must defeat are set to hold their position and are not attacked by other parties, so only you can destroy them. Some have their own name (Snowcat Raiders, Factor's Slavers, Ledger Slavers, Mystmountain Raiders of the Old Marks, Death Cult Hunters, Old Snake Cult Shrine) and always show on the map; the others look like ordinary bands of the same type.
+- **Quest bands** you must defeat are set to hold their position and are not attacked by other parties, so only you can destroy them. Each has its own name (Snowcat Raiders, Factor's Slavers, Ledger Slavers, Mystmountain Raiders of the Old Marks, Death Cult Hunters, Old Snake Cult Shrine, Snake Cult Raiders, The Priestess's Death Cult) and always shows on the map.
 - **Timing.** Some steps are checked once per in-game day, so a quest band can take up to a day to appear, and the next step can take up to a day to unlock after you win.
 - **Old saves.** These quests rely on background checks that were added in specific versions. A save started on a version without them may not unlock a quest (not confirmed for every version). A new campaign is the safe choice.
 
@@ -270,7 +270,7 @@ None found.
 
 ## Sir Roland: The Last Blow
 
-Sir Roland, a paladin of Astraea, was orphaned when a Snake Cult band burned his village. That band still raids the villages near Janos.
+Serpent Cultists took Sir Roland's parents when he was ten, on the road to the Harvest Festival near Cez. The same band is camped near Cez now.
 
 ### How to start
 - Sir Roland has been in your party for **30 days**. There is no renown requirement.
@@ -281,12 +281,14 @@ Sir Roland, a paladin of Astraea, was orphaned when a Snake Cult band burned his
 | "Then we answer it. Lead me to them, Sir Roland." | The quest starts. |
 | "Not yet, Sir Roland. They will still be there, and so will your goddess." | The offer comes back after another **30 days**. |
 
-### Stage 1: the raiders near Janos
-- Within a day, a **Snake Cult Party** appears near **Janos**. Destroy it. The next step unlocks up to a day later.
+### Stage 1: the raiders near Cez
+- Within a day, the **Snake Cult Raiders** camp near **Cez**: 21 men. They always show on the map. Destroy them. The next step unlocks within an hour.
 
 ### Stage 2: the priestess
-- Talk to Sir Roland: **"The raiders near Janos are scattered, Sir Roland. It is done."** Answer "We will run her down, Sir Roland. All of it, not half."
-- Within a day, an **Azi Dahaka Death Cult Marauders** band appears near **Janos**. Destroy it. The next step unlocks up to a day later.
+- Talk to Sir Roland: **"The raiders are scattered, Sir Roland. It is done."** Answer "We will run her down, Sir Roland. All of it, not half."
+- Within a day, **The Priestess's Death Cult** camps near **Cez**: the Serpent Priestess and 15 others. It always shows on the map.
+- **Bring Sir Roland.** The win only counts if he is in your party when you meet the band. If he is not, a message tells you so at once; if you break it anyway, a new band gathers within a day.
+- Within an hour of the win, a message box shows Sir Roland kneel on the field, and the next step unlocks.
 
 ### Stage 3: the rite
 Talk to Sir Roland: **"The priestess is dead, Sir Roland. It is over."** Answer "Your arm is enough, Sir Roland. Ride with me."
