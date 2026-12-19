@@ -29,6 +29,10 @@ Features list **Access:** — how to actually reach the content in-game.
 
 - **Five hidden town chests.** The tavern traveller's treasure map can now lead to a hidden chest in Sarleon, Cez or Ishkoman, as well as Rane and Valonbray: one per original realm. The new chests stand near each city's tavern. **Access:** any tavern → talk to the traveller → ask for rumors → buy the map (200 denars) → go to the named city → "Take a walk around the streets." → the chest by the tavern door.
 
+- **The two Falcon companion quests now know about each other.** Whether you knight Ansen or refound the Order of the Falcon first, Sir Rayne's words follow what already happened, and turning the order down after Ansen's knighting has its own line. The Snowcat Raiders only count if Ansen is in your party when you meet them: you are told at once if he is not, and a band broken without him is replaced by a new one that always shows on the map. Rayne now answers each of the three oaths, Larissa answers each of your answers, Ansen answers both of his confession choices, and Rayne tells you where to find Larissa. **Access:** Ansen and Sir Rayne in your party → party screen → talk to them as their quests progress; the Snowcat Raiders appear near Rane during Ansen's trial.
+
+- **Leslie's ledger quest is now played, not read.** Taking the ledger by force puts the Factor's Slavers in a camp outside Singal, and the ledger is yours when you break them; you can still pay for it instead. The rescue puts the Ledger Slavers there, and the honour, Leslie's thanks and the news that the captives are free come after the fight. Both camps always show on the map, are linked from the quest log, and only you can attack them. **Access:** Leslie in your party → her ledger quest → the Singal tavern keeper (force), then Leslie on the party screen (the rescue).
+
 ### Fixes
 
 - **The README's title and install steps now name the right version.** The 0.510 README still said 0.500.
