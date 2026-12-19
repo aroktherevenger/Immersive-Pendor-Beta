@@ -11,7 +11,7 @@ Six companions have a personal questline: **Ansen**, **Sir Rayne**, **Leslie**, 
 - **"Something on their mind" notice.** When a quest can be started, a message appears once: *"(Name) seems to have something weighing on their mind. You may wish to speak with them."* It only appears while the companion is in your party, and only once per companion.
 - **Reward messages.** When a companion gains skills from their quest, a message names each one, for example *"Alyssa: Power Strike +1."*
 - **Honor and relation numbers.** Immersive Pendor multiplies every honor and relation gain by 1.5 (rounded down). The numbers below are what you actually receive and see on screen.
-- **Quest bands** you must defeat are set to hold their position and are not attacked by other parties, so only you can destroy them. Many of them look like ordinary bands of the same type.
+- **Quest bands** you must defeat are set to hold their position and are not attacked by other parties, so only you can destroy them. Some have their own name (Snowcat Raiders, Factor's Slavers, Ledger Slavers, Mystmountain Raiders of the Old Marks) and always show on the map; the others look like ordinary bands of the same type.
 - **Timing.** Some steps are checked once per in-game day, so a quest band can take up to a day to appear, and the next step can take up to a day to unlock after you win.
 - **Old saves.** These quests rely on background checks that were added in specific versions. A save started on a version without them may not unlock a quest (not confirmed for every version). A new campaign is the safe choice.
 
@@ -38,8 +38,9 @@ Ansen wants to become a knight. The only order that might take him is the outlaw
 - When Rayne agrees, a band called the **Snowcat Raiders** appears near **Rane** within an hour. A message tells you they have been sighted.
 
 ### Stage 3: break the Snowcat Raiders
-- Find the Snowcat Raiders near Rane and destroy them. The quest advances within an hour.
-- Ansen does not have to be in your party for the win to count, though Sir Rayne asks for it in his speech.
+- With **Ansen in your party**, find the Snowcat Raiders near Rane and destroy them. They always show on the map. The quest advances within an hour.
+- The win only counts if Ansen is with you when you meet them. If he is not, a message tells you so at once.
+- If you break them without him, nothing is lost: a new band appears near Rane within an hour or two. Bring Ansen for that one.
 
 ### Stage 4: the vigil (choices decide Ansen's reward)
 With Sir Rayne in your party, talk to Ansen: **"It is time, Ansen. Let us hold the vigil. Sir Rayne is ready."** Ansen describes three trials. Each answer adds points to one of five virtues:
@@ -100,12 +101,13 @@ Sir Rayne wants to win back the standing of the Order of the Falcon, which still
 | Choice | Result |
 |---|---|
 | "Properly it is, then. Where does a chartered order begin?" | The quest starts. |
-| "The Falcon died with its honour intact, Sir Rayne. Leave it there." | Relation with Sir Rayne **+3**. **The questline ends for good**; the offer does not come back. |
+| "The Falcon died with its honour intact, Sir Rayne. Leave it there." (if Ansen is already knighted: "One new knight is enough for the Falcon, Sir Rayne. Leave the rest.") | Relation with Sir Rayne **+3**. **The questline ends for good**; the offer does not come back. He will still stand for Ansen in Ansen's quest. |
 
 ### Stage 1: win a tournament
 - Win a tournament in **any town** after accepting. The quest advances within an hour.
 
 ### Stage 2: Larissa in Rane
+- If you are not sure where to go, ask Sir Rayne: **"Sir Rayne, the lists are won. Where now?"**
 - Go to **Rane**, enter the tavern and talk to **Larissa**, the tavern keeper. Sir Rayne does not need to be with you.
 - All three answers work the same way:
   - "Mistress, the charter you remember is the one we mean to restore..." (only shown if your own Persuasion is 5 or more)
@@ -155,21 +157,23 @@ Leslie lost a caravan and her kin to raiders on the road from Singal to Janos. S
 | Choice | Needs | Cost |
 |---|---|---|
 | "Three thousand for the book. Done." | 3000 denars | -3000 denars |
-| "Leslie reads his book before he can shut it... One thousand, and we take the ledger." | 1000 denars and your own Trade skill 4 or more | -1000 denars |
-| "Then I will take the book off him another way." | nothing | free; a band appears near Singal, but fighting it is optional |
+| "Leslie reads his terms and finds the column he left out. One thousand, and we take the ledger." | 1000 denars and your own Trade skill 4 or more | -1000 denars |
+| "Then I will take the book off him another way." | nothing | free, but you must win a fight |
 
-All three get you the ledger right away. The 1000 denar option checks your own Trade skill (not Leslie's or the party's). The band from the third option is a Singalian Slavers band.
+- **Paying** (either price) gets you the ledger right away. The 1000 denar option checks your own Trade skill (not Leslie's or the party's).
+- **Force** puts a band called the **Factor's Slavers** in a camp outside Singal. It always shows on the map and is linked in the quest log. The ledger is yours within an hour of breaking them. They can number anywhere from about 20 to 85 men.
+- If that fight is too hard, go back to Morris and pay instead. The band then leaves.
 
 ### Stage 3: the reckoning (a permanent choice)
 Talk to Leslie: **"What does the book tell us, Leslie?"** Three captives from her caravan are still alive.
 
 | Choice | Result |
 |---|---|
-| "We go and get them. All three, or we do not come back." | Honor **+1**, relation with Leslie **+3**. A Singalian Slavers band appears near Singal; fighting it is optional and the quest ends either way. |
+| "We go and get them. All three, or we do not come back." | A band called the **Ledger Slavers** camps outside Singal. Break it to free the captives. Within an hour of the win: honor **+1**, relation with Leslie **+3**, and the quest is completed. |
 | "Five thousand denars. Put your road back together, Leslie..." (only shown with 5000 denars) | **-5000 denars**. Afterwards you receive **300 denars every 14 days** while Leslie is in your party, until a total of **7500** has been paid (25 payments, a profit of 2500). A message announces each payment. |
 | "Close the book, Leslie. Some things do not get paid back." | Relation with Leslie **+1**. |
 
-The quest is completed with any choice.
+The other two choices complete the quest at once. The Ledger Slavers always show on the map, are linked in the quest log, and can also number from about 20 to 85 men.
 
 **Total cost:** 2000 denars, plus 0, 1000 or 3000 at Singal, plus 5000 if you choose to fund her caravan (which pays back 7500 over time).
 
@@ -200,18 +204,26 @@ The band does **not** appear until you have done this step (the journal says so 
   - "I carry Diev Wodenssen's word. He said you would talk to a friend of his." (free)
 
 ### Stage 2: destroy the band
-- Within a day, a **Mystmountain Raiders** band appears near **Rane**. It looks like any other Mystmountain band but holds its position. Destroy it.
+- Within a day, a band named **Mystmountain Raiders of the Old Marks** appears near **Rane**. It always shows on the map and holds its position. Destroy it.
 - The next step unlocks up to a day after the fight.
 
-### Stage 3: the resolution (a permanent choice)
+### Stage 3: the choice (permanent)
 Talk to Diev: **"Diev. It is done. What would you have us do now?"**
 
 | Choice | Result |
 |---|---|
-| "We ride to Rane. Your father hears it from you, and we say the word over your mother tonight." | Honor **+3**, relation with Diev **+7**, party morale **+2**, Diev **Power Draw +1** (a message names the skill). |
-| "The coin goes to Rane. Your father first, then the other houses that lost what you lost..." | Honor **+1**, relation with Diev **+4**. |
+| "We ride to Rane. Your father hears it from you, and we say the word over your mother tonight." | The rite. Costs nothing. |
+| "The coin goes to Rane. Your father first, then the other houses that lost what you lost..." | The coin. **-1,000 denars**, paid at once. Only shown if you have 1,000 denars. |
 
-The quest is completed with either choice.
+The rewards come in the next stage.
+
+### Stage 4: take Diev home
+Enter **Rane** with Diev in your party. The quest ends there, and a closing line stays in your journal.
+
+| Your choice | Result |
+|---|---|
+| The rite | Honor **+3**, relation with Diev **+7**, party morale **+2**, Diev **Power Draw +1** (a message names the skill). |
+| The coin | Honor **+6**, relation with Diev **+4**, relation with Rane **+5**. |
 
 ### Ways to lock yourself out
 None found.
@@ -299,7 +311,7 @@ Any of the 20 companions can be sent to the Noldor to train, paid for with a pou
 ### How to send a companion
 Talk to the companion, choose **"I'd like to ask you something."**, then **"I'd like to send you to the Noldor for training..."**. Each pouch size has its own option. The option text shows how many full trainings of that size this companion has already used.
 
-The pouch is used up and the companion leaves your party. They come back on their own when the training is over. The reward is given when they are back in your party (checked every hour), together with a message.
+The pouch is used up and the companion leaves your party. They come back on their own when the training is over. The reward is given the moment you welcome them back, together with a message. To see how many days are left, open Reports, then **View companion mission report**.
 
 | Pouch | Time away | Experience | Every weapon proficiency | Rest after return |
 |---|---|---|---|---|

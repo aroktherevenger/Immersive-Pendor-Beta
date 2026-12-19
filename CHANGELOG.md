@@ -33,6 +33,8 @@ Features list **Access:** — how to actually reach the content in-game.
 
 - **Leslie's ledger quest is now played, not read.** Taking the ledger by force puts the Factor's Slavers in a camp outside Singal, and the ledger is yours when you break them; you can still pay for it instead. The rescue puts the Ledger Slavers there, and the honour, Leslie's thanks and the news that the captives are free come after the fight. Both camps always show on the map, are linked from the quest log, and only you can attack them. **Access:** Leslie in your party → her ledger quest → the Singal tavern keeper (force), then Leslie on the party screen (the rescue).
 
+- **Diev's quest now ends at home in Rane.** Choosing his reward used to close the quest on the spot, wherever you stood. Now you take Diev home, and the quest ends when you enter Rane with him, with a closing line that stays in your journal. The coin is now a real choice: it costs you 1,000 denars and earns more honor and Rane's goodwill, while riding home for the rite still gives Diev's friendship, party morale and +1 Power Draw. His enemies are now called the Mystmountain Raiders of the Old Marks and always show on the map near Rane, and Larissa tells you where they really are. Works in existing saves; if you already chose his reward, nothing changes. **Access:** Diev in your party → his quest → Larissa in the Rane tavern → the band near Rane → talk to Diev → enter Rane with him.
+
 ### Fixes
 
 - **The README's title and install steps now name the right version.** The 0.510 README still said 0.500.
