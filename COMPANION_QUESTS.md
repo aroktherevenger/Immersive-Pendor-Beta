@@ -12,6 +12,8 @@ Six companions have a personal questline: **Ansen**, **Sir Rayne**, **Leslie**, 
 - **Reward messages.** When a companion gains skills from their quest, a message names each one, for example *"Alyssa: Power Strike +1."*
 - **Honor and relation numbers.** Immersive Pendor multiplies every honor and relation gain by 1.5 (rounded down). The numbers below are what you actually receive and see on screen.
 - **Quest bands** you must defeat are set to hold their position and are not attacked by other parties, so only you can destroy them. Each has its own name (Snowcat Raiders, Factor's Slavers, Ledger Slavers, Mystmountain Raiders of the Old Marks, Death Cult Hunters, Old Snake Cult Shrine, Snake Cult Raiders, The Priestess's Death Cult) and always shows on the map.
+- **They ask for a word.** After you win one of these fights, a message says the companion would like a word with you, if they are in your party. Open the party screen, pick them and choose **Talk**: the talk is there whenever you are ready. Nothing opens by itself.
+- **The enemy speaks first.** The first time you meet most quest bands, the leader has something to say. The Snowcat Raiders, the Death Cult Hunters and the priestess only do so if the companion is with you. Depending on your reply, a companion who is not wounded may answer. Your replies change nothing in the quest.
 - **Timing.** Some steps are checked once per in-game day, so a quest band can take up to a day to appear, and the next step can take up to a day to unlock after you win.
 - **Old saves.** These quests rely on background checks that were added in specific versions. A save started on a version without them may not unlock a quest (not confirmed for every version). A new campaign is the safe choice.
 
@@ -81,6 +83,8 @@ With Ansen in your party, talk to Sir Rayne: **"He has stood your vigil."** Rayn
 - The quest is completed.
 
 ### Afterwards (flavour only)
+Within an hour a message says Ansen would like a word. On the party screen, Talk to him and choose "You wanted a word, Sir Ansen?". If Sir Rayne is in your party, he names the virtue Ansen showed at the vigil.
+
 With Sir Ansen in your party, one extra conversation unlocks with each of **Frederick of Mettenheim**, **Adonja** and **Boadice**. If Sir Rayne's own quest (below) is also finished, Sir Ansen has one more line about the order. None of these give rewards.
 
 ### Ways to lock yourself out
@@ -205,7 +209,7 @@ The band does **not** appear until you have done this step (the journal says so 
 
 ### Stage 2: destroy the band
 - Within a day, a band named **Mystmountain Raiders of the Old Marks** appears near **Rane**. It always shows on the map and holds its position. Destroy it.
-- The next step unlocks up to a day after the fight.
+- The next step unlocks within an hour of the fight.
 
 ### Stage 3: the choice (permanent)
 Talk to Diev: **"Diev. It is done. What would you have us do now?"**
@@ -218,7 +222,7 @@ Talk to Diev: **"Diev. It is done. What would you have us do now?"**
 The rewards come in the next stage.
 
 ### Stage 4: take Diev home
-Enter **Rane** with Diev in your party. The quest ends there, and a closing line stays in your journal.
+In **Rane**, with Diev in your party, choose **"Go with Diev to his father's house."** in the town menu. You walk into the house; his father and Diev wait upstairs by the table. Talk to the father: the quest ends when the talk is over, and a closing line stays in your journal. Leave the house (Tab) to return to the town menu.
 
 | Your choice | Result |
 |---|---|
@@ -249,7 +253,7 @@ Alyssa was raised as a priestess of the Snake Cult in a temple near Cez. The cul
 ### Stage 2: the shrine near Cez
 - Talk to Alyssa: **"The hunters are dead, Alyssa. You can breathe now."** Answer "We will ride. Bring the spear anyway."
 - Within a day, the **Old Snake Cult Shrine** appears near **Cez**. It always shows on the map.
-- **Bring Alyssa.** You can only attack while she is in your party.
+- **Bring Alyssa.** You can only attack while she is in your party. **"Speak with Alyssa first."** on the shrine page lets you talk before the fight; afterwards you are back on the shrine page, where you can attack.
 - It is a hideout fight, on foot: only you and the first six in your party list go in, so keep your best people (and Alyssa) at the top. A **Serpent Priestess** and an **Anaconda Knight** hold it along with the usual cultists, more of them the higher your level.
 - If you lose, the shrine stays and you can attack again. When you win, the next step unlocks at once.
 
@@ -288,7 +292,7 @@ Serpent Cultists took Sir Roland's parents when he was ten, on the road to the H
 - Talk to Sir Roland: **"The raiders are scattered, Sir Roland. It is done."** Answer "We will run her down, Sir Roland. All of it, not half."
 - Within a day, **The Priestess's Death Cult** camps near **Cez**: the Serpent Priestess and 15 others. It always shows on the map.
 - **Bring Sir Roland.** The win only counts if he is in your party when you meet the band. If he is not, a message tells you so at once; if you break it anyway, a new band gathers within a day.
-- Within an hour of the win, a message box shows Sir Roland kneel on the field, and the next step unlocks.
+- Within an hour of the win, a message says Sir Roland would like a word. Talk to him on the party screen ("The priestess is dead, Sir Roland. It is over."); that talk leads into the last step. If Alyssa is in your party too, the two of them speak first.
 
 ### Stage 3: the rite
 Talk to Sir Roland: **"The priestess is dead, Sir Roland. It is over."** Answer "Your arm is enough, Sir Roland. Ride with me."
