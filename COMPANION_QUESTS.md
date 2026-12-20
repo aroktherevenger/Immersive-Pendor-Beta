@@ -101,7 +101,7 @@ Sir Rayne wants to win back the standing of the Order of the Falcon, which still
 ### How to start
 - Sir Rayne has been in your party for **30 days**.
 - Your renown is **150 or more**.
-- Talk to Sir Rayne: **"Sir Rayne, you carry something. Speak your mind."**
+- Talk to Sir Rayne: **"Sir Rayne, something is on your mind. Out with it."**
 
 | Choice | Result |
 |---|---|
@@ -126,7 +126,7 @@ Talk to Sir Rayne: **"Sir Rayne. It is time."** With full packs Sir Rayne asks y
 |---|---|
 | "Strict and lawful. Exactly as the Charta sets it down." | Leadership +1, Trainer +1, Persuasion +1 |
 | "Open to anyone worth the name. Birth does not enter into it." | Trainer +2, First Aid +1 |
-| "Proven by deeds. The charter travels at the point of a sword or it does not travel." | Power Strike +1, Ironflesh +1, Riding +1 |
+| "Proven by deeds. A man earns his place in it with his sword." | Power Strike +1, Ironflesh +1, Riding +1 |
 
 **Rewards (any oath)**
 - Sir Rayne's skill package above.
@@ -142,14 +142,14 @@ Talk to Sir Rayne: **"Sir Rayne. It is time."** With full packs Sir Rayne asks y
 
 ## Leslie: The Quartermaster's Ledger
 
-Leslie lost a caravan and her kin to raiders on the road from Singal to Janos. She kept the manifest and wants to find the slaver's ledger that holds the rest of the names. This quest costs money and gives no stat rewards.
+Leslie's brother died when the Jatu took their caravan outside Laria. She wants to find the slaver's ledger that shows whether any of her people were sold on alive. This quest costs money and gives no stat rewards.
 
 ### How to start
 - Leslie has been in your party for **30 days**.
 - Your renown is **50 or more**.
 - Your party's **Trade skill is 6 or more** (the best Trade among you and your party heroes counts).
 - Talk to Leslie: **"You look far from home, Leslie."**
-- Accept with "We will find him, Leslie." Choosing "Another time, Leslie." changes nothing, and you can ask again at any time.
+- Accept with "We will find that ledger, Leslie." Choosing "Another time, Leslie." changes nothing, and you can ask again at any time.
 
 ### Stage 1: ask a tavern keeper (2000 denars)
 - With Leslie in your party and at least **2000 denars**, talk to the tavern keeper in **any town**: "Have you heard word of a slaver's ledger?..."
@@ -162,7 +162,7 @@ Leslie lost a caravan and her kin to raiders on the road from Singal to Janos. S
 | Choice | Needs | Cost |
 |---|---|---|
 | "Three thousand for the book. Done." | 3000 denars | -3000 denars |
-| "Leslie reads his terms and finds the column he left out. One thousand, and we take the ledger." | 1000 denars and your own Trade skill 4 or more | -1000 denars |
+| "I have read the factor's terms, keeper. He left a column out. One thousand, and we take the ledger." | 1000 denars and your own Trade skill 4 or more | -1000 denars |
 | "Then I will take the book off him another way." | nothing | free, but you must win a fight |
 
 - **Paying** (either price) gets you the ledger right away. The 1000 denar option checks your own Trade skill (not Leslie's or the party's).
@@ -175,8 +175,8 @@ Talk to Leslie: **"What does the book tell us, Leslie?"** Three captives from he
 | Choice | Result |
 |---|---|
 | "We go and get them. All three, or we do not come back." | A band called the **Ledger Slavers** camps outside Singal. Break it to free the captives. Within an hour of the win: honor **+1**, relation with Leslie **+3**, and the quest is completed. |
-| "Five thousand denars. Put your road back together, Leslie..." (only shown with 5000 denars) | **-5000 denars**. Afterwards you receive **300 denars every 14 days** while Leslie is in your party, until a total of **7500** has been paid (25 payments, a profit of 2500). A message announces each payment. |
-| "Close the book, Leslie. Some things do not get paid back." | Relation with Leslie **+1**. |
+| "Five thousand denars, Leslie. Get a caravan back on the road and pay me back out of the trade." (only shown with 5000 denars) | **-5000 denars**. Afterwards you receive **300 denars every 14 days** while Leslie is in your party, until a total of **7500** has been paid (25 payments, a profit of 2500). A message announces each payment. |
+| "Close the book, Leslie. I am sorry. I cannot spare the men." | Relation with Leslie **+1**. |
 
 The other two choices complete the quest at once. The Ledger Slavers always show on the map, are linked in the quest log, and can also number from about 20 to 85 men.
 
@@ -193,12 +193,12 @@ Diev wants to destroy the Mystmountain band that killed his birth parents. He wa
 
 ### How to start
 - Diev has been in your party for **30 days**. There is no renown requirement.
-- Talk to Diev: **"You seem far away, Diev."**
+- Talk to Diev: **"Something is eating at you, Diev."**
 
 | Choice | Result |
 |---|---|
-| "I will stand with you, Diev. Where do we start?" | The quest starts. |
-| "Not today, Diev. It will keep, and so will I." | The offer and its notice come back after another **30 days**. |
+| "I will stand with you, Diev. Tell me where to look." | The quest starts. |
+| "Not now, Diev. The company is needed elsewhere first." | The offer and its notice come back after another **30 days**. |
 
 ### Stage 1: ask Larissa in Rane
 The band does **not** appear until you have done this step (the journal says so too):

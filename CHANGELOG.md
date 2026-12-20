@@ -56,6 +56,7 @@ Features list **Access:** — how to actually reach the content in-game.
 - **Ansen's quest waits for Sir Rayne.** Ansen's knighthood needs Sir Rayne, but his quest opened even if Rayne had never ridden with you, and then stalled. It now opens once Rayne has been in your party. The stage 1 journal says to find Rayne in a tavern if he is not with you.
 - **Turning down Sir Rayne's quest now says it is final.** Both answers end with "That is my last word on it.", as Ansen's does.
 - **Companion quest text fixes.** Leslie's journal asks for the slaver's ledger (she already has the manifest) and names the 2,000 denar price. The tavern keeper's line about the factor now fits Singal's own tavern. Frederick no longer names a town where he called Ansen a bookworm. Alyssa's last answer is "I will take the armour." (it read as a refusal). The quest guide now says the notices are checked once a day.
+- **The companion quests speak in each companion's own voice.** Leslie's quest now follows the story she tells when you hire her: her brother died when the Jatu took their caravan outside Laria, and the slaver's ledger shows whether any of her people were sold on alive. Her 5,000 denar choice now says what it does: she pays you back out of the trade. Diev talks like Diev. Lines the companions shared are gone, and nobody narrates the skill reward at the knighting or at Sir Roland's rite. **Access:** the companion quest talks; the quest guide quotes the new lines.
 
 ---
 
