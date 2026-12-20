@@ -109,3 +109,5 @@ The Dismemberment Mod Kit for the decapitation effects, sounds and head model, a
 FrozenPainter for the reworked scenes (Hidden Mines of Al-Aziz, D'Shar Raider Lair, Brigand Camp, Snake Cult Shrine, Vanskerry Landing, Yasin and 16 more D'Shar villages), used with permission.
 
 Iceqatius for the Slavers Domain scene (OSP), the base of the Jatu slaver lair.
+
+Sharken, thank you for all the bug reports and feedback.
