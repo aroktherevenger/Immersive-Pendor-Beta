@@ -43,6 +43,8 @@ Features list **Access:** — how to actually reach the content in-game.
 
 - **The Counting House pyre is your choice.** On the morning of the burning, the page used to offer only "Go to the gate." You can now also choose "Ride on and leave it to them.", and it is done without you. **Access:** main story, Chapter 4: the morning the Inquisitor's men build a pyre before the Counting House gate.
 
+- **The six companion quests now pay in step with what they ask.** Diev's homecoming and the rescue of Leslie's people now give 1000 experience, like the other four. The rescue also gives Leslie Trade +1, and more honour and thanks than before. Alyssa's last talk has a second answer: have the Anaconda armour buried instead of taking it, for more honour and more of her trust. Her skill reward is now Power Throw, for her throwing spears. Sir Roland's last talk has a second answer too: turn the credit down and have him send word to Cez that the Harvest road is safe, for more honour and standing with Cez. Taking his arm now also gives him Ironflesh +1. Saves keep working; a quest you already finished is not paid again. **Access:** the end of each companion quest (Diev: his father's house in Rane; Leslie: break the Ledger Slavers; Alyssa and Sir Roland: talk to them on the party screen after their last fight). The quest guide lists every reward.
+
 ### Fixes
 
 - **The README's title and install steps now name the right version.** The 0.510 README still said 0.500.

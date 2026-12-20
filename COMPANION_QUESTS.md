@@ -9,8 +9,8 @@ Six companions have a personal questline: **Ansen**, **Sir Rayne**, **Leslie**, 
 - **Talking to a companion** means: open the party screen, select the companion, and click **Talk**. New quest options appear in the companion's normal conversation menu.
 - **The 30 day clock** starts the first time the companion is in your party. Dismissing them does not reset it. The clock is checked once per in-game day.
 - **"Something on their mind" notice.** When a quest can be started, a message appears once: *"(Name) seems to have something weighing on their mind. You may wish to speak with them."* It only appears while the companion is in your party, and once per offer: answering "not now" brings the offer and the notice back after 30 days.
-- **Reward messages.** When a companion gains skills from their quest, a message names each one, for example *"Alyssa: Power Strike +1."*
-- **Honor and relation numbers.** Immersive Pendor multiplies every honor and relation gain by 1.5 (rounded down). The numbers below are what you actually receive and see on screen.
+- **Reward messages.** When a companion gains skills from their quest, a message names each one, for example *"Alyssa: Power Throw +1."*
+- **Honor and relation numbers.** Immersive Pendor multiplies every honor gain and every gain in relation with a person by 1.5 (rounded down); relation with a town (Rane, Cez) is not multiplied. The numbers below are what you actually receive and see on screen.
 - **Quest bands** you must defeat are set to hold their position and are not attacked by other parties, so only you can destroy them. Each has its own name (Snowcat Raiders, Factor's Slavers, Ledger Slavers, Mystmountain Raiders of the Old Marks, Death Cult Hunters, Old Snake Cult Shrine, Snake Cult Raiders, The Priestess's Death Cult) and always shows on the map.
 - **They ask for a word.** After you win one of these fights, a message says the companion would like a word with you, if they are in your party. Open the party screen, pick them and choose **Talk**: the talk is there whenever you are ready. Nothing opens by itself.
 - **The enemy speaks first.** The first time you meet most quest bands, the leader has something to say. The Snowcat Raiders, the Death Cult Hunters and the priestess only do so if the companion is with you. Depending on your reply, a companion who is not wounded may answer. Your replies change nothing in the quest.
@@ -142,7 +142,7 @@ Talk to Sir Rayne: **"Sir Rayne. It is time."** With full packs Sir Rayne asks y
 
 ## Leslie: The Quartermaster's Ledger
 
-Leslie's brother died when the Jatu took their caravan outside Laria. She wants to find the slaver's ledger that shows whether any of her people were sold on alive. This quest costs money and gives no stat rewards.
+Leslie's brother died when the Jatu took their caravan outside Laria. She wants to find the slaver's ledger that shows whether any of her people were sold on alive. This quest costs money; only the rescue ending gives experience and a skill.
 
 ### How to start
 - Leslie has been in your party for **30 days**.
@@ -174,7 +174,7 @@ Talk to Leslie: **"What does the book tell us, Leslie?"** Three captives from he
 
 | Choice | Result |
 |---|---|
-| "We go and get them. All three, or we do not come back." | A band called the **Ledger Slavers** camps outside Singal. Break it to free the captives. Within an hour of the win: honor **+1**, relation with Leslie **+3**, and the quest is completed. |
+| "We go and get them. All three, or we do not come back." | A band called the **Ledger Slavers** camps outside Singal. Break it to free the captives. Within an hour of the win: honor **+3**, relation with Leslie **+7**, Leslie **Trade +1**, you gain **1000 experience**, and the quest is completed. |
 | "Five thousand denars, Leslie. Get a caravan back on the road and pay me back out of the trade." (only shown with 5000 denars) | **-5000 denars**. Afterwards you receive **300 denars every 14 days** while Leslie is in your party, until a total of **7500** has been paid (25 payments, a profit of 2500). A message announces each payment. |
 | "Close the book, Leslie. I am sorry. I cannot spare the men." | Relation with Leslie **+1**. |
 
@@ -227,8 +227,8 @@ In **Rane**, with Diev in your party, choose **"Go with Diev to his father's hou
 
 | Your choice | Result |
 |---|---|
-| The rite | Honor **+3**, relation with Diev **+7**, party morale **+2**, Diev **Power Draw +1** (a message names the skill). |
-| The coin | Honor **+6**, relation with Diev **+4**, relation with Rane **+5**. |
+| The rite | Honor **+3**, relation with Diev **+7**, party morale **+2**, Diev **Power Draw +1** (a message names the skill), **1000 experience**. |
+| The coin | Honor **+6**, relation with Diev **+4**, relation with Rane **+5**, **1000 experience**. |
 
 ### Ways to lock yourself out
 None found.
@@ -259,14 +259,14 @@ Alyssa was raised as a priestess of the Snake Cult in a temple near Cez. The cul
 - If you lose, the shrine stays and you can attack again. When you win, the next step unlocks at once.
 
 ### Stage 3: the resolution
-Talk to Alyssa: **"The shrine is silent now, Alyssa."** Answer "I will take the armour. Let us go and find your market." With full packs your only answer is "My packs are full..."; Alyssa holds the armour until you make room, so nothing is lost.
+Talk to Alyssa: **"The shrine is silent now, Alyssa."** Choose one answer. With full packs the armour answer is replaced by "My packs are full..."; Alyssa holds the armour until you make room, so nothing is lost, and the bury answer is still there.
 
-**Rewards**
-- Alyssa: **Power Strike +1**.
-- You receive the **Anaconda Plate Armor**.
-- Honor **+3**, relation with Alyssa **+7**.
-- You gain **1000 experience**.
-- The quest is completed.
+| Your answer | Rewards |
+|---|---|
+| "I will take the armour. Let us go and find your market." | You receive the **Anaconda Plate Armor**. Honor **+3**, relation with Alyssa **+7**. |
+| "Bury it. I will not wear their pattern any more than you will. Then we find your market." | No item. Honor **+4**, relation with Alyssa **+12**. |
+
+Both answers: Alyssa **Power Throw +1**, you gain **1000 experience**, and the quest is completed.
 
 ### Ways to lock yourself out
 None found.
@@ -296,13 +296,14 @@ Serpent Cultists took Sir Roland's parents when he was ten, on the road to the H
 - Within an hour of the win, a message says Sir Roland would like a word. Talk to him on the party screen ("The priestess is dead, Sir Roland. It is over."); that talk leads into the last step. If Alyssa is in your party too, the two of them speak first.
 
 ### Stage 3: the rite
-Talk to Sir Roland: **"The priestess is dead, Sir Roland. It is over."** Answer "Your arm is enough, Sir Roland. Ride with me."
+Talk to Sir Roland: **"The priestess is dead, Sir Roland. It is over."** Choose one answer. (He has taken a vow of poverty, so there is no item.)
 
-**Rewards**
-- Sir Roland: **Power Strike +1**. (He has taken a vow of poverty, so there is no item.)
-- Honor **+3**, relation with Sir Roland **+7**.
-- You gain **1000 experience**.
-- The quest is completed.
+| Your answer | Rewards |
+|---|---|
+| "Your arm is enough, Sir Roland. Ride with me." | Sir Roland **Power Strike +1, Ironflesh +1**. Honor **+3**, relation with Sir Roland **+12**. |
+| "It is not my due, Sir Roland. Send word to Cez that the Harvest road is safe again, and ride with me." | Sir Roland **Power Strike +1**. Honor **+4**, relation with Sir Roland **+7**, relation with **Cez +5**. |
+
+Both answers: you gain **1000 experience**, Sir Roland stays in your party, and the quest is completed.
 
 ### Ways to lock yourself out
 None found.
