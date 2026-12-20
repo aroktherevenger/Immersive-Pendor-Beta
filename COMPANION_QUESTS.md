@@ -7,8 +7,8 @@ Six companions have a personal questline: **Ansen**, **Sir Rayne**, **Leslie**, 
 ## How these quests work
 
 - **Talking to a companion** means: open the party screen, select the companion, and click **Talk**. New quest options appear in the companion's normal conversation menu.
-- **The 30 day clock** starts the first time the companion is in your party. Dismissing them does not reset it. The clock is checked once per in-game hour.
-- **"Something on their mind" notice.** When a quest can be started, a message appears once: *"(Name) seems to have something weighing on their mind. You may wish to speak with them."* It only appears while the companion is in your party, and only once per companion.
+- **The 30 day clock** starts the first time the companion is in your party. Dismissing them does not reset it. The clock is checked once per in-game day.
+- **"Something on their mind" notice.** When a quest can be started, a message appears once: *"(Name) seems to have something weighing on their mind. You may wish to speak with them."* It only appears while the companion is in your party, and once per offer: answering "not now" brings the offer and the notice back after 30 days.
 - **Reward messages.** When a companion gains skills from their quest, a message names each one, for example *"Alyssa: Power Strike +1."*
 - **Honor and relation numbers.** Immersive Pendor multiplies every honor and relation gain by 1.5 (rounded down). The numbers below are what you actually receive and see on screen.
 - **Quest bands** you must defeat are set to hold their position and are not attacked by other parties, so only you can destroy them. Each has its own name (Snowcat Raiders, Factor's Slavers, Ledger Slavers, Mystmountain Raiders of the Old Marks, Death Cult Hunters, Old Snake Cult Shrine, Snake Cult Raiders, The Priestess's Death Cult) and always shows on the map.
@@ -25,6 +25,7 @@ Ansen wants to become a knight. The only order that might take him is the outlaw
 
 ### How to start
 - Ansen has been in your party for **30 days**.
+- Sir Rayne has been in your party at least once. Until then Ansen keeps his worry to himself.
 - Your renown is **100 or more**.
 - Talk to Ansen: **"You look troubled, Ansen."**
 
@@ -35,7 +36,7 @@ Ansen wants to become a knight. The only order that might take him is the outlaw
 | "Half this company is still walking because of you, Ansen. Keep the tent. That is my answer, and it will not change." | **Ends the questline for good.** Ansen gets **First Aid +1, Surgery +1, Wound Treatment +1** (a message lists them). |
 
 ### Stage 2: Sir Rayne's sponsorship
-- Recruit Sir Rayne if you have not. With Ansen in your party, talk to Sir Rayne: **"My companion Ansen wishes to take the spurs. Would you stand for him?"**
+- If Sir Rayne has left your party, find him in a tavern and take him back into service. With Ansen in your party, talk to Sir Rayne: **"My companion Ansen wishes to take the spurs. Would you stand for him?"**
 - Rayne refuses at first. Answer **"He has earned the right to be heard. That much you owe him."** to win him over. Answering "You have the right of it. I will let it lie." just ends the talk; you can ask again later.
 - When Rayne agrees, a band called the **Snowcat Raiders** appears near **Rane** within an hour. A message tells you they have been sighted.
 
@@ -74,7 +75,7 @@ In practice:
 - "Break the vigil. Treat him." plus "Pity her." gives Mercy 3 and turns a Courage or Honor vigil into the healer package.
 
 ### Stage 5: the dubbing
-With Ansen in your party, talk to Sir Rayne: **"He has stood your vigil."** Rayne knights him.
+With Ansen in your party, talk to Sir Rayne: **"He has stood your vigil."** Rayne knights him. With full packs Sir Rayne asks you to make room first; nothing is lost.
 
 **Rewards**
 - Ansen is renamed **Sir Ansen** and gains the skill package from the vigil.
@@ -105,7 +106,7 @@ Sir Rayne wants to win back the standing of the Order of the Falcon, which still
 | Choice | Result |
 |---|---|
 | "Properly it is, then. Where does a chartered order begin?" | The quest starts. |
-| "The Falcon died with its honour intact, Sir Rayne. Leave it there." (if Ansen is already knighted: "One new knight is enough for the Falcon, Sir Rayne. Leave the rest.") | Relation with Sir Rayne **+3**. **The questline ends for good**; the offer does not come back. He will still stand for Ansen in Ansen's quest. |
+| "The Falcon died with its honour intact, Sir Rayne. Leave it there. That is my last word on it." (if Ansen is already knighted: "One new knight is enough for the Falcon, Sir Rayne. Leave the rest. That is my last word on it.") | Relation with Sir Rayne **+3**. **The questline ends for good**; the offer does not come back. He will still stand for Ansen in Ansen's quest. |
 
 ### Stage 1: win a tournament
 - Win a tournament in **any town** after accepting. The quest advances within an hour.
@@ -119,7 +120,7 @@ Sir Rayne wants to win back the standing of the Order of the Falcon, which still
   - "Sir Rayne sent me. He has staked his name on it, and he does not spend that lightly."
 
 ### Stage 3: the refounding (a permanent choice)
-Talk to Sir Rayne: **"Sir Rayne. It is time."** Choose the code of the restored order:
+Talk to Sir Rayne: **"Sir Rayne. It is time."** With full packs Sir Rayne asks you to make room first; nothing is lost. Choose the code of the restored order:
 
 | Oath | Sir Rayne gains |
 |---|---|
@@ -197,7 +198,7 @@ Diev wants to destroy the Mystmountain band that killed his birth parents. He wa
 | Choice | Result |
 |---|---|
 | "I will stand with you, Diev. Where do we start?" | The quest starts. |
-| "Not today, Diev. It will keep, and so will I." | The offer comes back after another **30 days**. |
+| "Not today, Diev. It will keep, and so will I." | The offer and its notice come back after another **30 days**. |
 
 ### Stage 1: ask Larissa in Rane
 The band does **not** appear until you have done this step (the journal says so too):
@@ -245,7 +246,7 @@ Alyssa was raised as a priestess of the Snake Cult in a temple near Cez. The cul
 | Choice | Result |
 |---|---|
 | "Then they have found the both of us. Where do we start?" | The quest starts. |
-| "Not today. Stay near the column, and we will talk when there is less on the fire." | The offer comes back after another **30 days**. |
+| "Not today. Stay near the column, and we will talk when there is less on the fire." | The offer and its notice come back after another **30 days**. |
 
 ### Stage 1: the hunters near Janos
 - Within a day, a band called the **Death Cult Hunters** camps near **Janos**: 23 men, led by an Anaconda Knight. It always shows on the map. Destroy it. The next step unlocks up to a day later.
@@ -258,7 +259,7 @@ Alyssa was raised as a priestess of the Snake Cult in a temple near Cez. The cul
 - If you lose, the shrine stays and you can attack again. When you win, the next step unlocks at once.
 
 ### Stage 3: the resolution
-Talk to Alyssa: **"The shrine is silent now, Alyssa."** Answer "Keep the armour. Let us go and find your market."
+Talk to Alyssa: **"The shrine is silent now, Alyssa."** Answer "I will take the armour. Let us go and find your market." With full packs your only answer is "My packs are full..."; Alyssa holds the armour until you make room, so nothing is lost.
 
 **Rewards**
 - Alyssa: **Power Strike +1**.
@@ -283,7 +284,7 @@ Serpent Cultists took Sir Roland's parents when he was ten, on the road to the H
 | Choice | Result |
 |---|---|
 | "Then we answer it. Lead me to them, Sir Roland." | The quest starts. |
-| "Not yet, Sir Roland. They will still be there, and so will your goddess." | The offer comes back after another **30 days**. |
+| "Not yet, Sir Roland. They will still be there, and so will your goddess." | The offer and its notice come back after another **30 days**. |
 
 ### Stage 1: the raiders near Cez
 - Within a day, the **Snake Cult Raiders** camp near **Cez**: 21 men. They always show on the map. Destroy them. The next step unlocks within an hour.
